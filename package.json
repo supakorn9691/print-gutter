@@ -1,0 +1,10 @@
+{
+  "name": "print-gutter",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": { "fix": "node scripts/fix.ts",
+    "test": "node --test test/fix.test.ts" },
+  "dependencies": { "pdf-lib": "^1.17.1" }
+}

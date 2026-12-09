@@ -1,0 +1,4 @@
+node_modules/
+*_gutter.pdf
+!examples/*_gutter.pdf
+package-lock.json
